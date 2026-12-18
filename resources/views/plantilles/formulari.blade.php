@@ -33,10 +33,10 @@
             </select>
         </div>
 
-        {{-- Desplegable a partir d'un altre model: el controlador passa $categories = Categoria::all() --}}
+        {{-- Desplegable a partir d'un altre model: el controlador passa $categories = DatabaseSeeder::all() --}}
         {{--
         <div class="mb-3">
-            <label class="form-label">Categoria</label>
+            <label class="form-label">DatabaseSeeder</label>
             <select name="categoria_id" class="form-select">
                 @foreach ($categories as $categoria)
                     <option value="{{ $categoria->id }}" @selected(old('categoria_id') == $categoria->id)>
