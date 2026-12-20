@@ -38,9 +38,9 @@
         <div class="mb-3">
             <label class="form-label">DatabaseSeeder</label>
             <select name="categoria_id" class="form-select">
-                @foreach ($categories as $categoria)
-                    <option value="{{ $categoria->id }}" @selected(old('categoria_id') == $categoria->id)>
-                        {{ $categoria->nom }}
+                @foreach ($categories as $categories)
+                    <option value="{{ $categories->id }}" @selected(old('categoria_id') == $categories->id)>
+                        {{ $categories->nom }}
                     </option>
                 @endforeach
             </select>

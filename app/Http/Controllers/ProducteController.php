@@ -2,7 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Empleat;
 use App\Models\Producte;
 use App\Enums\Plataforma;
 

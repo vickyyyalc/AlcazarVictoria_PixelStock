@@ -1,7 +1,11 @@
+
 @extends('layouts.app')
 
 @section('content')
-    <h1 class="h3">Empleats @isset($departament) de {{ $departament->value }} @endisset</h1>
+    <h1 class="h3">
+        Empleats @isset($departament) de {{ $departament->value }} @endisset
+    </h1>
+
     <p class="text-muted">{{ $empleats->count() }} empleats</p>
 
     <table class="table table-striped bg-white">
@@ -10,7 +14,6 @@
             <th>Nom</th>
             <th>Correu</th>
             <th>Departament</th>
-            <th>Categoria</th>
             <th class="text-end">Sou</th>
         </tr>
         </thead>
@@ -20,7 +23,6 @@
                 <td>{{ $empleat->nom }}</td>
                 <td>{{ $empleat->email }}</td>
                 <td>{{ $empleat->departament->value }}</td>
-                <td>{{ $empleat->categoria?->nom ?? '—' }}</td>
                 <td class="text-end">{{ number_format($empleat->sou, 2, ',', '.') }} €</td>
             </tr>
         @empty

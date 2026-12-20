@@ -16,7 +16,11 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // Usuaris: migrate:fresh els esborra, per això es tornen a crear aquí. Contrasenya de tots: password
-        $admin = User::create(['name' => 'Admin', 'email' => 'admin@pixelstock.test', 'password' => 'admin123']);
+        $admin = User::create([
+            'name' => 'Anna Admin',
+            'email' => 'admin@pixelstock.test',
+            'password' => 'password'
+        ]);
 
         // Empleats
         Empleat::create(['nom' => 'Marta Soler', 'email' => 'marta@pixel.cat', 'departament' => 'VENDES', 'sou' => 1850]);
@@ -28,7 +32,7 @@ class DatabaseSeeder extends Seeder
         Empleat::where('departament', 'VENDES')->get();
         Empleat::first()->departament;
 
-        // 30 productes: [sku, nom, plataforma, preu de venda, categoria]
+        // 30 productes: [sku, nom, plataforma, preu de venda, categories]
         $productes = [
             ['NES-0001', 'Super Mario Bros.', 'NES', 39.90, 'Jocs'],
             ['NES-0002', 'The Legend of Zelda', 'NES', 54.50, 'Jocs'],
