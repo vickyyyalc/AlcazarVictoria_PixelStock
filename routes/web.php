@@ -32,6 +32,7 @@ Route::middleware('auth')->group(function () {
 
     // Categories
     Route::get('/categories', [CategoriaController::class, 'index'])->name('categories.index');
+    Route::get('/productes/categoria/{categoria}', [ProducteController::class, 'perCategoria'])->name('productes.categoria');
 
 });
 

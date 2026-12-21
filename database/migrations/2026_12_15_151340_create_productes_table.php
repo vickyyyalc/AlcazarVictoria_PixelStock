@@ -13,11 +13,15 @@ return new class extends Migration
             $table->string('sku', 12)
                 ->unique();
             $table->string('nom', 100);
-            $table->enum('plataforma', ['NES', 'SNES', 'MEGADRIVE', 'GAMEBOY', 'N64', 'PLAYSTATION ']);
+            $table->enum('plataforma', [
+                'NES',
+                'SNES',
+                'MEGADRIVE',
+                'GAMEBOY',
+                'N64',
+                'PLAYSTATION '
+            ]);
             $table->decimal('preu_venda', 8, 2);
-            $table->foreignId('categoria_id')
-                ->nullable()
-                ->constrained('categories');
             $table->timestamps();
         });
     }

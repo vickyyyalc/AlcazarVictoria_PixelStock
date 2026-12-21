@@ -18,7 +18,9 @@
         @forelse ($categories as $categoria)
             <tr>
                 <td>{{ $categoria->nom }}</td>
-                <td>{{ $categoria->productes_count }}</td>
+                <td class="text-end">
+                    {{ $categoria->productes_count }}
+                </td>
             </tr>
         @empty
             <tr>
